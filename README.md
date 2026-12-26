@@ -1,7 +1,7 @@
 # Candidate UI
 
 A React page for managing candidates: add, view, edit, delete, search and filter. It uses the REST API in
-the separate `candidate-service` repository.
+the separate [candidate-service](https://github.com/ishasachan/candidate-service) repository.
 
 React 19 · Vite · plain JavaScript and CSS
 
@@ -35,4 +35,5 @@ writes the production files to `dist/`. Serve them from the same address as the 
 | Icons | `src/Icon.jsx` |
 | Colours (listed at the top) and layout | `src/styles.css` |
 
-There are no automated UI tests yet. The design and AI usage documents are in `candidate-service/docs`.
+There are no automated UI tests yet. The [design](https://github.com/ishasachan/candidate-service/blob/main/docs/DESIGN.md) and
+[AI usage](https://github.com/ishasachan/candidate-service/blob/main/docs/AI_USAGE.md) documents are in the API repository.
