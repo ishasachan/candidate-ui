@@ -5,6 +5,13 @@ the separate [candidate-service](https://github.com/ishasachan/candidate-service
 
 React 19 · Vite · plain JavaScript and CSS
 
+## Live demo
+
+https://isha-candidate-ui.onrender.com (select **Use demo login**, then **Log in**)
+
+The demo runs on free hosting and sleeps when unused, so the first load can take a few minutes. It holds sample
+data only.
+
 ## Run it
 
 1. Start the API on port 8080 by following the README in `candidate-service`.
